@@ -1,0 +1,164 @@
+[
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 2,
+    "question": "生成器と識別器を競わせて学習し、本物に近いデータを生成するモデルはどれか。",
+    "choices": ["GAN(敵対的生成ネットワーク)", "オートエンコーダ", "決定木", "SVM"],
+    "answer": [0],
+    "explanation": "GANは生成器(Generator)が偽データを作り、識別器(Discriminator)が真偽を見分けるよう敵対的に学習する。リアルな画像生成などに使われる。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 3,
+    "question": "GANの学習で、生成器が似たような出力ばかり生成し多様性を失う問題を何と呼ぶか。",
+    "choices": ["モード崩壊(モードコラプス)", "勾配消失", "過学習", "次元の呪い"],
+    "answer": [0],
+    "explanation": "モード崩壊はGANの生成器が一部のパターンばかり生成し、データの多様性を再現できなくなる現象。学習の不安定さに起因する。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 3,
+    "question": "潜在変数を確率分布として学習し、そこからサンプリングしてデータを生成するモデルはどれか。",
+    "choices": ["VAE(変分オートエンコーダ)", "ResNet", "YOLO", "LSTM"],
+    "answer": [0],
+    "explanation": "VAEは入力を潜在空間の確率分布(平均・分散)として符号化し、そこからサンプリングして復元・生成する生成モデル。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 2,
+    "question": "ノイズを徐々に加える過程と、それを逆にたどってノイズ除去する過程を学習し、高品質な画像生成を行うモデルはどれか。",
+    "choices": ["拡散モデル(ディフュージョンモデル)", "GAN", "決定木", "word2vec"],
+    "answer": [0],
+    "explanation": "拡散モデルは画像にノイズを加える順過程と、ノイズを除去する逆過程を学習する。Stable Diffusionなど高品質画像生成の主流。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 2,
+    "question": "大規模言語モデルが、もっともらしいが事実と異なる内容を生成してしまう現象を何と呼ぶか。",
+    "choices": ["ハルシネーション", "モード崩壊", "勾配爆発", "過学習"],
+    "answer": [0],
+    "explanation": "ハルシネーション(幻覚)は、LLMが事実に基づかない誤情報をもっともらしく生成する現象。RAGや事実確認で軽減を図る。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 3,
+    "question": "人間の評価(好ましさ)を報酬として強化学習でモデルを調整し、LLMの応答を人間の意図に合わせる手法はどれか。",
+    "choices": ["RLHF(人間のフィードバックによる強化学習)", "転移学習", "蒸留", "バギング"],
+    "answer": [0],
+    "explanation": "RLHFは人間の好みを反映した報酬モデルを使い、強化学習でLLMの出力を望ましい方向へ調整する。ChatGPT等の調整に用いられた。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 2,
+    "question": "LLMに外部の知識データベースを検索させ、その結果を踏まえて回答を生成させる手法はどれか。",
+    "choices": ["RAG(検索拡張生成)", "ファインチューニング", "蒸留", "データ拡張"],
+    "answer": [0],
+    "explanation": "RAG(Retrieval-Augmented Generation)は外部知識を検索して文脈に加え、ハルシネーションを抑えつつ最新・正確な回答を生成する。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 2,
+    "question": "プロンプトに思考の手順を促し、途中の推論を明示させることで複雑な問題の正答率を高める手法はどれか。",
+    "choices": ["思考の連鎖(Chain-of-Thought)", "ドロップアウト", "early stopping", "バッチ正規化"],
+    "answer": [0],
+    "explanation": "Chain-of-Thought(CoT)は「順を追って考えて」と段階的推論を促すプロンプト技法で、算数・論理問題などで効果がある。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 3,
+    "question": "モデル・データ・計算量を増やすほど性能が予測可能に向上するという経験則を何と呼ぶか。",
+    "choices": ["スケーリング則(スケーリング法則)", "ムーアの法則", "ベルの法則", "メトカーフの法則"],
+    "answer": [0],
+    "explanation": "スケーリング則は、LLMの性能がモデルサイズ・データ量・計算量の増加に伴い、べき乗則的に向上するという経験則。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 1,
+    "question": "エージェントが環境と相互作用し、報酬を最大化する行動方策を学習する機械学習の枠組みはどれか。",
+    "choices": ["強化学習", "教師あり学習", "教師なし学習", "転移学習"],
+    "answer": [0],
+    "explanation": "強化学習はエージェントが状態に応じて行動し、得られる報酬の総和を最大化する方策を試行錯誤で学習する枠組み。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 2,
+    "question": "強化学習で、状態と行動の組に対する価値(行動価値)を学習する代表的な手法はどれか。",
+    "choices": ["Q学習", "k-means", "PCA", "word2vec"],
+    "answer": [0],
+    "explanation": "Q学習は状態・行動の価値Q(s,a)を更新しながら最適方策を学習する代表的な価値ベース手法。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 3,
+    "question": "Q関数をニューラルネットワークで近似し、経験再生やターゲットネットワークを用いて学習を安定化した手法はどれか。",
+    "choices": ["DQN(Deep Q-Network)", "GAN", "BERT", "AdaBoost"],
+    "answer": [0],
+    "explanation": "DQNはQ学習を深層NNで近似し、経験再生(リプレイバッファ)やターゲットネットワークで学習を安定させた。Atariゲームで成果を上げた。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 3,
+    "question": "強化学習で、既知の良い行動を選ぶことと未知の行動を試すことの間のジレンマを何と呼ぶか。",
+    "choices": ["探索と活用のトレードオフ", "バイアスとバリアンスのトレードオフ", "過学習と未学習", "適合率と再現率"],
+    "answer": [0],
+    "explanation": "探索(exploration)と活用(exploitation)のトレードオフは、報酬を得るために既知の最善を選ぶか、より良い行動を探すかの調整問題。ε-greedyなどで扱う。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 2,
+    "question": "DeepMindが開発し、モンテカルロ木探索と深層強化学習で囲碁のトッププロに勝利したシステムはどれか。",
+    "choices": ["AlphaGo", "Watson", "Deep Blue", "ELIZA"],
+    "answer": [0],
+    "explanation": "AlphaGoは深層強化学習とモンテカルロ木探索を組み合わせ、2016年に囲碁世界トップ棋士に勝利した。Deep Blueはチェスのシステム。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 2,
+    "question": "方策(行動の確率分布)そのものを勾配法で直接最適化する強化学習の手法群を何と呼ぶか。",
+    "choices": ["方策勾配法", "Q学習", "決定木学習", "クラスタリング"],
+    "answer": [0],
+    "explanation": "方策勾配法は方策を直接パラメータ化して報酬期待値を勾配上昇で最大化する。連続行動空間に強い。Actor-Criticは価値と方策を併用する。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "基盤モデル(Foundation Model)とは、大規模データで事前学習し、さまざまな下流タスクに応用できる汎用的なモデルを指す。正しいか。",
+    "choices": ["正しい", "誤り"],
+    "answer": [0],
+    "explanation": "正しい。基盤モデルは大規模な事前学習により広範なタスクへ転用できる汎用モデル。大規模言語モデル(LLM)もその一種。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "multiple",
+    "difficulty": 3,
+    "question": "次のうち、生成モデルに分類されるものをすべて選べ。",
+    "choices": ["GAN", "VAE", "拡散モデル", "ランダムフォレスト"],
+    "answer": [0, 1, 2],
+    "explanation": "GAN・VAE・拡散モデルはデータを生成する生成モデル。ランダムフォレストは分類・回帰に使う識別モデルで生成は行わない。"
+  },
+  {
+    "category": "生成AI・強化学習",
+    "type": "single",
+    "difficulty": 2,
+    "question": "少数の例をプロンプトに含めてタスクを実行させる手法を何と呼ぶか。",
+    "choices": ["few-shot学習(文脈内学習)", "転移学習", "蒸留", "敵対的学習"],
+    "answer": [0],
+    "explanation": "few-shot(文脈内学習)はプロンプトに数例を示してタスクを行わせる。例を示さないzero-shotもある。モデルの重みは更新しない。"
+  }
+]

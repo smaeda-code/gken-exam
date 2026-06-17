@@ -1,0 +1,164 @@
+[
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 1,
+    "question": "画像認識で広く使われ、畳み込み層とプーリング層を基本構成とするニューラルネットワークはどれか。",
+    "choices": ["畳み込みニューラルネットワーク(CNN)", "リカレントニューラルネットワーク(RNN)", "敵対的生成ネットワーク(GAN)", "オートエンコーダ"],
+    "answer": [0],
+    "explanation": "CNNは畳み込み層で局所特徴を抽出し、プーリング層で縮約する。画像認識・物体検出など視覚タスクで標準的に使われる。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 2,
+    "question": "畳み込み層が画像認識で有効な理由として最も適切なものはどれか。",
+    "choices": ["重み共有により少ないパラメータで局所特徴を抽出でき、位置ずれにも頑健", "全結合により全画素を独立に学習するため", "時系列の依存関係を捉えるため", "報酬を最大化するため"],
+    "answer": [0],
+    "explanation": "畳み込みはフィルタを画像全体で共有(重み共有)するためパラメータが少なく、局所特徴を抽出でき平行移動に頑健。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 2,
+    "question": "特徴マップを縮小し、最大値を代表値として取り出す操作を何と呼ぶか。",
+    "choices": ["マックスプーリング", "パディング", "ストライド畳み込みの逆操作", "バッチ正規化"],
+    "answer": [0],
+    "explanation": "マックスプーリングは領域内の最大値を取り出してダウンサンプリングする。位置ずれへの頑健性と計算量削減に寄与する。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 2,
+    "question": "2012年のILSVRCで優勝し、ディープラーニングブームの契機となったCNNはどれか。",
+    "choices": ["AlexNet", "LeNet", "ResNet", "Transformer"],
+    "answer": [0],
+    "explanation": "AlexNet(2012)はReLUやドロップアウト、GPU学習を活用し従来手法を大きく上回って優勝、深層学習ブームの火付け役となった。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 3,
+    "question": "層をまたいで入力を加算するスキップ結合(残差接続)を導入し、超深層化を可能にしたモデルはどれか。",
+    "choices": ["ResNet", "VGG", "AlexNet", "LeNet"],
+    "answer": [0],
+    "explanation": "ResNetは残差接続(スキップ結合)により勾配消失を抑え、100層を超える超深層ネットの学習を可能にした。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 3,
+    "question": "小さな3×3の畳み込みを多数積み重ねたシンプルな構成で知られるCNNはどれか。",
+    "choices": ["VGG", "GoogLeNet", "ResNet", "YOLO"],
+    "answer": [0],
+    "explanation": "VGGは3×3畳み込みを多数積み重ねた均質な構成が特徴。層を深くすることで表現力を高めたが、パラメータ数は多い。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 3,
+    "question": "複数サイズの畳み込みを並列に適用するインセプションモジュールを特徴とするモデルはどれか。",
+    "choices": ["GoogLeNet", "VGG", "LeNet", "U-Net"],
+    "answer": [0],
+    "explanation": "GoogLeNet(Inception)は異なるカーネルサイズの畳み込みを並列に行うインセプション構造でパラメータ効率を高めた。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 2,
+    "question": "物体検出において、1回の処理で位置とクラスを同時に推定し高速に動作する手法はどれか。",
+    "choices": ["YOLO", "R-CNN", "U-Net", "word2vec"],
+    "answer": [0],
+    "explanation": "YOLO(You Only Look Once)は画像を一度の推論で領域とクラスを予測する1段階検出器で高速。R-CNN系は候補領域抽出と分類の2段階で精度重視。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 3,
+    "question": "画像の各画素がどのクラスに属するかを推定するタスクを何と呼ぶか。",
+    "choices": ["セマンティックセグメンテーション", "物体検出", "画像分類", "姿勢推定"],
+    "answer": [0],
+    "explanation": "セマンティックセグメンテーションは画素単位でクラス分類するタスク。FCNやU-Netが代表的。物体検出は矩形(バウンディングボックス)で位置を示す。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 3,
+    "question": "医療画像などで使われる、エンコーダ・デコーダ構造とスキップ接続をもつセグメンテーション向けモデルはどれか。",
+    "choices": ["U-Net", "YOLO", "BERT", "GAN"],
+    "answer": [0],
+    "explanation": "U-Netは縮小(エンコーダ)と拡大(デコーダ)をスキップ接続でつなぐU字構造のセグメンテーションモデルで、医療画像で広く使われる。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 2,
+    "question": "学習データを反転・回転・拡大縮小などで水増しし、過学習を抑える手法を何と呼ぶか。",
+    "choices": ["データ拡張(データオーグメンテーション)", "プーリング", "正規化", "蒸留"],
+    "answer": [0],
+    "explanation": "データ拡張は画像を反転・回転・切り抜き・色変化などで増やし、汎化性能を高め過学習を抑える。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 3,
+    "question": "CNNがどの領域に注目して判断したかをヒートマップで可視化し、判断根拠の説明に使われる手法はどれか。",
+    "choices": ["Grad-CAM", "ドロップアウト", "バッチ正規化", "k-means"],
+    "answer": [0],
+    "explanation": "Grad-CAMは勾配情報を用いて、CNNが画像のどこに注目して分類したかをヒートマップで示す。XAI(説明可能AI)の手法の一つ。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 2,
+    "question": "畳み込みで出力サイズを調整したり端の情報を保つために、入力の周囲に画素を補う操作を何と呼ぶか。",
+    "choices": ["パディング", "プーリング", "ストライド", "ドロップアウト"],
+    "answer": [0],
+    "explanation": "パディングは入力の周囲を0などで埋める操作。出力サイズの維持や端の特徴の保持に使われる。ストライドはフィルタの移動幅。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 2,
+    "question": "フィルタを適用する際の移動幅(ステップ)を表す用語はどれか。",
+    "choices": ["ストライド", "パディング", "チャネル", "エポック"],
+    "answer": [0],
+    "explanation": "ストライドはフィルタを動かす歩幅。大きくすると出力が小さくなり計算量が減るが、細かな情報は失われやすい。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 3,
+    "question": "1つ1つの物体を個体として区別しつつ画素単位で領域を求めるタスクを何と呼ぶか。",
+    "choices": ["インスタンスセグメンテーション", "セマンティックセグメンテーション", "画像分類", "画像生成"],
+    "answer": [0],
+    "explanation": "インスタンスセグメンテーションは同じクラスでも個体ごとに区別して領域を求める。Mask R-CNNが代表例。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "multiple",
+    "difficulty": 3,
+    "question": "次のうち、物体検出のモデル(タスク)に該当するものをすべて選べ。",
+    "choices": ["YOLO", "SSD", "Faster R-CNN", "word2vec"],
+    "answer": [0, 1, 2],
+    "explanation": "YOLO・SSD・Faster R-CNNはいずれも物体検出モデル。word2vecは単語の分散表現を学習する自然言語処理の手法で対象外。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 1,
+    "question": "1998年にLeCunらが提案し、手書き数字認識(MNIST)で用いられた初期のCNNはどれか。",
+    "choices": ["LeNet", "AlexNet", "ResNet", "EfficientNet"],
+    "answer": [0],
+    "explanation": "LeNet(LeNet-5)はLeCunらが提案した初期のCNNで、手書き数字認識に用いられた。CNNの基本構成の原型。"
+  },
+  {
+    "category": "CNN・画像",
+    "type": "single",
+    "difficulty": 3,
+    "question": "モデルの深さ・幅・入力解像度をバランスよく拡大(複合スケーリング)して効率を高めたCNNはどれか。",
+    "choices": ["EfficientNet", "VGG", "LeNet", "RNN"],
+    "answer": [0],
+    "explanation": "EfficientNetは深さ・幅・解像度を複合的にスケーリングし、少ない計算量で高精度を達成したモデル。"
+  }
+]

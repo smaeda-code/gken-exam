@@ -1,0 +1,164 @@
+[
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 1,
+    "question": "時系列データや文章など順序のあるデータを扱うのに適し、過去の状態を保持しながら処理するニューラルネットはどれか。",
+    "choices": ["リカレントニューラルネットワーク(RNN)", "畳み込みニューラルネットワーク(CNN)", "オートエンコーダ", "サポートベクターマシン"],
+    "answer": [0],
+    "explanation": "RNNは内部状態(隠れ状態)を次の時刻へ受け渡すことで系列データの依存関係を扱う。文章・音声・株価などに使われる。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 2,
+    "question": "RNNの長期依存の学習を改善するため、入力・出力・忘却の3つのゲートとセル状態(CEC)を持つ構造はどれか。",
+    "choices": ["LSTM", "CNN", "GAN", "word2vec"],
+    "answer": [0],
+    "explanation": "LSTM(Long Short-Term Memory)はゲート機構とセル状態により、通常のRNNが苦手な長期依存を学習できる。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 3,
+    "question": "LSTMを簡略化し、ゲート数を減らして計算効率を高めた構造はどれか。",
+    "choices": ["GRU", "BERT", "VGG", "SVM"],
+    "answer": [0],
+    "explanation": "GRU(Gated Recurrent Unit)はLSTMよりゲートが少なくパラメータが少ない。性能は近く、計算が軽い。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 2,
+    "question": "入力系列をエンコーダで圧縮し、デコーダで別系列を生成する、機械翻訳などに使われる枠組みはどれか。",
+    "choices": ["seq2seq(エンコーダ・デコーダ)", "オートエンコーダ", "GAN", "決定木"],
+    "answer": [0],
+    "explanation": "seq2seqはエンコーダで入力系列を固定長ベクトルにし、デコーダで出力系列を生成する。機械翻訳・要約・対話などに使われる。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 3,
+    "question": "入力系列の中で関連の強い箇所に重みを置いて参照する仕組みを何と呼ぶか。",
+    "choices": ["アテンション(注意機構)", "プーリング", "ドロップアウト", "正則化"],
+    "answer": [0],
+    "explanation": "アテンションは出力の各時点で入力のどこに注目すべきかを重みで表す機構。seq2seqの長文性能を改善し、Transformerの中核となった。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 2,
+    "question": "RNNを使わず自己注意機構と位置エンコーディングで系列を並列処理する、現代の大規模言語モデルの基盤となるアーキテクチャはどれか。",
+    "choices": ["Transformer", "LSTM", "CNN", "オートエンコーダ"],
+    "answer": [0],
+    "explanation": "Transformerは自己注意(Self-Attention)で系列内の関係を捉え、RNNを使わないため並列計算が可能。BERTやGPTの基盤。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 3,
+    "question": "文の前後双方向の文脈を考慮し、マスクした単語を予測する事前学習(マスク言語モデル)を行うモデルはどれか。",
+    "choices": ["BERT", "GPT", "word2vec", "ResNet"],
+    "answer": [0],
+    "explanation": "BERTは双方向Transformerで、文中の一部を隠して当てるマスク言語モデルにより事前学習する。文書分類や質問応答などに強い。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 3,
+    "question": "直前までの単語から次の単語を予測する自己回帰型の言語モデルとして知られるものはどれか。",
+    "choices": ["GPT", "BERT", "U-Net", "k-means"],
+    "answer": [0],
+    "explanation": "GPTは自己回帰(次単語予測)で学習する言語モデル。BERT(双方向・マスク)との学習方式の違いは頻出。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 2,
+    "question": "単語を意味の近さが反映されたベクトルで表現する手法で、スキップグラムやCBOWを含むものはどれか。",
+    "choices": ["word2vec", "TF-IDF", "BERT", "YOLO"],
+    "answer": [0],
+    "explanation": "word2vecは単語を分散表現(ベクトル)で表す手法。中心語から周辺語を予測するスキップグラムと、周辺語から中心語を予測するCBOWがある。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 3,
+    "question": "word2vecのうち、中心語から周辺語を予測するモデルはどれか。",
+    "choices": ["スキップグラム", "CBOW", "TF-IDF", "n-gram"],
+    "answer": [0],
+    "explanation": "スキップグラムは中心語から周辺語を予測する。CBOWは逆に周辺語から中心語を予測する。両者の向きの違いは頻出。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 2,
+    "question": "ある単語の重要度を、文書内での出現頻度と全文書での希少性から評価する古典的手法はどれか。",
+    "choices": ["TF-IDF", "word2vec", "アテンション", "ソフトマックス"],
+    "answer": [0],
+    "explanation": "TF-IDFは単語頻度(TF)と逆文書頻度(IDF)の積で重要度を測る。多くの文書に出る一般語の重みを下げる。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 2,
+    "question": "日本語の文を単語(形態素)に分割し品詞を付与する処理を何と呼ぶか。",
+    "choices": ["形態素解析", "構文解析", "意味解析", "正規化"],
+    "answer": [0],
+    "explanation": "形態素解析は文を意味の最小単位(形態素)に分割し品詞情報を付与する。日本語は分かち書きされないため特に重要。MeCabなどが使われる。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 3,
+    "question": "通常のRNNやLSTMで、勾配が層を遡るほど急激に大きくなり学習が不安定になる問題を何と呼ぶか。",
+    "choices": ["勾配爆発", "勾配消失", "モード崩壊", "過学習"],
+    "answer": [0],
+    "explanation": "勾配爆発は勾配が指数的に増大して発散する問題。勾配クリッピング(上限を設ける)で対処する。逆に小さくなるのが勾配消失。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 3,
+    "question": "前向きと後ろ向きの両方向からRNNを適用し、前後の文脈を同時に捉える構造を何と呼ぶか。",
+    "choices": ["双方向RNN(Bidirectional RNN)", "残差接続", "エンコーダ・デコーダ", "アテンション"],
+    "answer": [0],
+    "explanation": "双方向RNNは系列を前からと後ろからの両方向で処理し、各時点で前後の文脈を利用できる。固有表現抽出などで有効。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 2,
+    "question": "音声認識や音声合成で用いられる、音声の特徴を表す代表的な特徴量はどれか。",
+    "choices": ["メル周波数ケプストラム係数(MFCC)", "TF-IDF", "ジニ係数", "バウンディングボックス"],
+    "answer": [0],
+    "explanation": "MFCCは人間の聴覚特性(メル尺度)に基づく音声特徴量で、音声認識で広く使われてきた。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 3,
+    "question": "DeepMindが開発し、生の波形を直接生成して自然な音声合成を実現したモデルはどれか。",
+    "choices": ["WaveNet", "word2vec", "YOLO", "ResNet"],
+    "answer": [0],
+    "explanation": "WaveNetは音声波形を直接自己回帰的に生成する深層生成モデルで、自然な音声合成を実現した。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "single",
+    "difficulty": 2,
+    "question": "音声認識で古くから用いられてきた、状態遷移を確率的にモデル化する手法はどれか。",
+    "choices": ["隠れマルコフモデル(HMM)", "畳み込みニューラルネット", "決定木", "k-means"],
+    "answer": [0],
+    "explanation": "隠れマルコフモデル(HMM)は観測されない状態の遷移を確率的に扱うモデルで、深層学習以前の音声認識の中核だった。"
+  },
+  {
+    "category": "RNN・自然言語",
+    "type": "multiple",
+    "difficulty": 3,
+    "question": "Transformerに関する記述として正しいものをすべて選べ。",
+    "choices": ["自己注意機構を用いる", "RNNを使わず並列計算が可能", "位置エンコーディングで単語の順序情報を与える", "畳み込み層が必須である"],
+    "answer": [0, 1, 2],
+    "explanation": "Transformerは自己注意機構を中心とし、RNNや畳み込みを使わずに並列処理できる。順序情報は位置エンコーディングで補う。"
+  }
+]
